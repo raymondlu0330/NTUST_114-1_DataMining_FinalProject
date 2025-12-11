@@ -1,0 +1,24 @@
+# --- Python 一般忽略 ---
+__pycache__/
+*.py[cod]
+*.so
+
+# --- 專案特定大檔案忽略 (Big Files) ---
+# 1. 資料集資料夾
+data/
+
+# 2. 模型權重與 Checkpoint 資料夾 (截圖中的三個資料夾)
+garage_forecast/
+garage_nf/
+garage_tsformer/
+
+# 3. 其他可能的輸出結果 (視情況決定是否要忽略)
+# experiments_results/
+# 如果你想保留實驗結果圖表給助教看，就不要取消上面這行的註解
+# 但如果裡面的 log 檔太大，可以只忽略 log:
+# experiments_results/**/*.log
+
+# --- VS Code / 系統檔 ---
+.vscode/
+.DS_Store
+```
