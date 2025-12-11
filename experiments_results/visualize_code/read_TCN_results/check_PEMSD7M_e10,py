@@ -1,0 +1,15 @@
+import numpy as np
+
+base = "garage_nf/PEMSD7M/METR-LA_METRLA_to_PEMSD7M_e10"
+
+mae = np.load(base + "/val_mae.npy")
+rmse = np.load(base + "/val_rmse.npy")
+mape = np.load(base + "/val_mape.npy")
+
+print("MAE shape:", mae.shape)
+print("RMSE shape:", rmse.shape)
+print("MAPE shape:", mape.shape)
+
+print("MAE:", mae)
+print("RMSE:", rmse)
+print("MAPE:", mape)
